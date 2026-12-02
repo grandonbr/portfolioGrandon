@@ -1070,5 +1070,234 @@ body::-webkit-scrollbar-thumb {
         width: 325px;
         height: 175px;
     }
-    
+
+}
+
+/* ---------- Project cards + details modal ---------- */
+.projectCard {
+    cursor: pointer;
+}
+
+.projectCard:focus-visible {
+    outline: 3px solid #ff3f3f;
+    outline-offset: -3px;
+}
+
+body.pmLock {
+    overflow: hidden;
+}
+
+.projectModal {
+    margin: auto; /* the global reset removes the default centering */
+    padding: 0;
+    width: min(1100px, 94vw);
+    max-height: 92vh;
+    overflow: hidden;
+    border: 3px solid #ff3f3f;
+    border-radius: 16px;
+    background: #0e0e15;
+    color: aliceblue;
+}
+
+.projectModal[open] {
+    display: flex;
+    flex-direction: column;
+    animation: pmIn .25s ease-out;
+}
+
+.projectModal::backdrop {
+    background: rgba(0, 0, 0, .78);
+}
+
+@keyframes pmIn {
+    from {
+        opacity: 0;
+        transform: translateY(16px) scale(.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.pmClose {
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    z-index: 2;
+    width: 44px;
+    height: 44px;
+    border: 2px solid #ff3f3f;
+    border-radius: 50%;
+    background: #0e0e15;
+    color: aliceblue;
+    font-size: 3.2rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.pmClose:hover {
+    background: #ff3f3f;
+}
+
+.pmBody {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 2.4rem;
+    padding: 3.6rem 2.4rem 2.4rem;
+    overflow-y: auto;
+}
+
+.pmGallery {
+    position: sticky;
+    top: 0;
+    align-self: start;
+    min-width: 0;
+}
+
+.pmInfo {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.pmStage {
+    position: relative;
+}
+
+.pmStage img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+    border-radius: 10px;
+    background: #000;
+}
+
+.pmNav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, .65);
+    color: #fff;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.pmNav:hover {
+    background: #ff3f3f;
+}
+
+.pmPrev {
+    left: 8px;
+}
+
+.pmNext {
+    right: 8px;
+}
+
+.pmCaption {
+    margin: 1rem 0;
+    font-size: 1.8rem;
+    color: #b9b4b4;
+}
+
+.pmThumbs {
+    display: flex;
+    gap: 1rem;
+}
+
+.pmThumb {
+    flex: 0 1 100px;
+    min-width: 0;
+    padding: 0;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    background: none;
+    overflow: hidden;
+    opacity: .6;
+    cursor: pointer;
+}
+
+.pmThumb img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+}
+
+.pmThumb[aria-current="true"] {
+    border-color: #ff3f3f;
+    opacity: 1;
+}
+
+.pmInfo h2 {
+    margin-bottom: 1rem;
+    font-size: 3.6rem;
+}
+
+.pmInfo h3 {
+    margin: 1.8rem 0 .6rem;
+    font-size: 2.4rem;
+    color: #ff3f3f;
+}
+
+.pmInfo p {
+    font-size: 2rem;
+    line-height: 1.35;
+}
+
+.pmTags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .8rem;
+    list-style: none;
+}
+
+.pmTags li {
+    padding: .2rem 1rem;
+    border: 1px solid #ff3f3f;
+    border-radius: 99px;
+    font-size: 1.6rem;
+}
+
+.pmSteps {
+    display: grid;
+    gap: 1rem;
+    padding-left: 2.6rem;
+}
+
+.pmSteps li {
+    font-size: 1.9rem;
+    line-height: 1.35;
+}
+
+.pmSteps strong {
+    color: #ffb3b3;
+}
+
+@media (max-width:900px) {
+    .pmBody {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 4.4rem 1.6rem 1.6rem;
+    }
+
+    .pmGallery {
+        position: static;
+    }
+
+    .pmInfo h2 {
+        font-size: 3rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .projectModal[open] {
+        animation: none;
+    }
 }

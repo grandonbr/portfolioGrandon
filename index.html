@@ -92,8 +92,47 @@
                 <p>My first LandingPage website. Made with HTML, CSS and JavaScript. In a course of JavaScript i learned
                     how to do LandingPage sites with a great visual for users.</p>
             </div>
+            <div class="hoverMeImg projectCard" data-project="ocr" role="button" tabindex="0" aria-haspopup="dialog"
+                aria-label="Open details of the project Document OCR System">
+                <img src="assets/Images/projects/ocr-cover.svg"
+                    alt="A scanned ID document with its fields being filled into a registration form" width="580"
+                    height="290">
+                <h3 class="h3Project">Document OCR System</h3>
+                <p>Reads photos of documents and fills the registration form by itself, built for notary offices.
+                    Click to see how it works.</p>
+            </div>
+            <div class="hoverMeImg projectCard" data-project="chatbot" role="button" tabindex="0" aria-haspopup="dialog"
+                aria-label="Open details of the project Chatbot Platform">
+                <img src="assets/Images/projects/chatbot-cover.svg"
+                    alt="A chat window where an AI agent answers a customer" width="580" height="290">
+                <h3 class="h3Project">Chatbot Platform</h3>
+                <p>An online platform to create chatbots and AI agents that answer customers on WhatsApp.
+                    Click to see how it works.</p>
+            </div>
         </div>
     </section>
+    <dialog id="projectModal" class="projectModal" aria-labelledby="pmTitle">
+        <button class="pmClose" type="button" aria-label="Close project details">&times;</button>
+        <div class="pmBody">
+            <div class="pmGallery">
+                <div class="pmStage">
+                    <button class="pmNav pmPrev" type="button" aria-label="Previous image">&#10094;</button>
+                    <img id="pmImage" src="" alt="">
+                    <button class="pmNav pmNext" type="button" aria-label="Next image">&#10095;</button>
+                </div>
+                <p id="pmCaption" class="pmCaption" aria-live="polite"></p>
+                <div id="pmThumbs" class="pmThumbs"></div>
+            </div>
+            <div class="pmInfo">
+                <h2 id="pmTitle"></h2>
+                <ul id="pmTags" class="pmTags"></ul>
+                <h3>What it does</h3>
+                <p id="pmWhat"></p>
+                <h3>How it was built</h3>
+                <ol id="pmSteps" class="pmSteps"></ol>
+            </div>
+        </div>
+    </dialog>
     <section id="aboutMe" class="aboutMe mainBg">
         <div class="padAbout">
             <h1>About Me</h1>

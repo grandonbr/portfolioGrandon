@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 580" role="img" aria-label="Plan tiers from Free to Enterprise, billed by AI messages">
+  <rect width="1160" height="580" fill="#0e0e15"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="580" y="70" fill="#f0e6e6" font-size="32" font-weight="bold">Plans grow with AI messages</text>
+    <g>
+      <rect x="40" y="130" width="200" height="330" rx="18" fill="#181822" stroke="#2fb467" stroke-width="3"/>
+      <rect x="260" y="130" width="200" height="330" rx="18" fill="#181822" stroke="#ff3f3f" stroke-width="2"/>
+      <rect x="480" y="130" width="200" height="330" rx="18" fill="#181822" stroke="#ff3f3f" stroke-width="2"/>
+      <rect x="700" y="130" width="200" height="330" rx="18" fill="#181822" stroke="#ff3f3f" stroke-width="2"/>
+      <rect x="920" y="130" width="200" height="330" rx="18" fill="#181822" stroke="#f2b035" stroke-width="3"/>
+    </g>
+    <g fill="#f0e6e6" font-size="26" font-weight="bold">
+      <text x="140" y="180">Free</text><text x="360" y="180">Starter</text><text x="580" y="180">Pro</text><text x="800" y="180">Business</text><text x="1020" y="180">Enterprise</text>
+    </g>
+    <g fill="#ff3f3f"><rect x="80" y="400" width="120" height="14" rx="7" fill="#2fb467"/><rect x="300" y="360" width="120" height="14" rx="7"/><rect x="300" y="400" width="80" height="14" rx="7"/><rect x="520" y="320" width="120" height="14" rx="7"/><rect x="520" y="360" width="120" height="14" rx="7"/><rect x="520" y="400" width="100" height="14" rx="7"/><rect x="740" y="280" width="120" height="14" rx="7"/><rect x="740" y="320" width="120" height="14" rx="7"/><rect x="740" y="360" width="120" height="14" rx="7"/><rect x="740" y="400" width="120" height="14" rx="7"/><rect x="960" y="240" width="120" height="14" rx="7" fill="#f2b035"/><rect x="960" y="280" width="120" height="14" rx="7" fill="#f2b035"/><rect x="960" y="320" width="120" height="14" rx="7" fill="#f2b035"/><rect x="960" y="360" width="120" height="14" rx="7" fill="#f2b035"/><rect x="960" y="400" width="120" height="14" rx="7" fill="#f2b035"/></g>
+    <g fill="#b9b4b4" font-size="20"><text x="140" y="240">100 messages</text><text x="140" y="268">per month</text><text x="580" y="240">more messages</text><text x="1020" y="240">custom</text></g>
+    <text x="580" y="520" fill="#f0e6e6" font-size="22">Only one metric to understand: AI messages.</text>
+    <text x="1130" y="565" fill="#6d6666" font-size="14" text-anchor="end">Illustrative image</text>
+  </g>
+</svg>

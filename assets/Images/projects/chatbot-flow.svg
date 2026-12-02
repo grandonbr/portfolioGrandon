@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 580" role="img" aria-label="Customer message goes to an AI agent that can use integrations and replies">
+  <rect width="1160" height="580" fill="#0e0e15"/>
+  <defs><marker id="ar" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1 1 L10 6 L1 11" fill="none" stroke="#ff3f3f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="580" y="60" fill="#f0e6e6" font-size="32" font-weight="bold">What happens when a customer writes</text>
+    <g fill="#181822" stroke="#ff3f3f" stroke-width="3">
+      <rect x="50" y="200" width="230" height="130" rx="16"/>
+      <rect x="350" y="200" width="230" height="130" rx="16"/>
+      <rect x="650" y="200" width="230" height="130" rx="16"/>
+      <rect x="930" y="200" width="190" height="130" rx="16"/>
+    </g>
+    <g fill="#f0e6e6" font-size="24" font-weight="bold">
+      <text x="165" y="252">Customer</text><text x="165" y="284">message</text>
+      <text x="465" y="252">AI agent</text><text x="465" y="284">understands</text>
+      <text x="765" y="252">Integrations</text><text x="765" y="284">(if needed)</text>
+      <text x="1025" y="252">Reply</text><text x="1025" y="284">sent back</text>
+    </g>
+    <g fill="#b9b4b4" font-size="18">
+      <text x="165" y="313">WhatsApp / site</text><text x="465" y="313">uses its instructions</text><text x="765" y="313">look up / save data</text><text x="1025" y="313">1 AI reply</text>
+    </g>
+    <g stroke="#ff3f3f" stroke-width="5" fill="none" marker-end="url(#ar)" stroke-linecap="round">
+      <path d="M285 265 H340"/><path d="M585 265 H640"/><path d="M885 265 H920"/>
+    </g>
+    <rect x="350" y="430" width="770" height="70" rx="16" fill="#2c2515" stroke="#f2b035" stroke-width="3"/>
+    <text x="735" y="474" fill="#f6dc9a" font-size="24" font-weight="bold">1 AI reply = 1 message counted for billing</text>
+    <text x="1130" y="565" fill="#6d6666" font-size="14" text-anchor="end">Illustrative image</text>
+  </g>
+</svg>
