@@ -1,239 +1,456 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 
 <head>
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-RH1G2J0JV0"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RH1G2J0JV0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
 
-  gtag('config', 'G-RH1G2J0JV0');
-</script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="assets/styles/assets.css">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/Images/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/Images/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/Images/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Gemunu+Libre:wght@200..800&family=Jersey+25&family=Luckiest+Guy&family=Press+Start+2P&family=Wallpoet&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <script src="https://kit.fontawesome.com/804d1d9284.js" crossorigin="anonymous"></script>
+    gtag('config', 'G-RH1G2J0JV0');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bruno "Grandon" Costa — QA Tester &amp; Web Developer</title>
+  <meta name="description" content="Portfolio of Bruno 'Grandon' Costa, QA Tester and web developer from Brazil. Document OCR, chatbot platform and web projects.">
+  <meta name="theme-color" content="#111318">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/Images/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/Images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/Images/favicon-16x16.png">
+  <link rel="manifest" href="assets/Images/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&family=Instrument+Sans:wght@400;500;600;700&family=Red+Hat+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&icon_names=arrow_forward,arrow_upward,check,chevron_left,chevron_right,close,code,mail,menu,open_in_new,photo_camera,send,verified,work&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles/tailwind.css">
 </head>
 
-<body>
-    <input id="closeMenu" class="closeMenu" type="checkbox" aria-label="Close menu" role="button" aria-pressed="true">
-    <label class="closMenuLabel" for="closeMenu" title="close menu"></label>
-    <aside id="aside">
-        <div id="menu" class="menu">
-            <a href="#intro">
-                <h1 class="logo" onclick="getElementById('closeMenu').checked = false">Grandon</h1>
-            </a>
-            <nav class="navDisplay">
-                <ul class="items" onclick="getElementById('closeMenu').checked = false">
-                    <li><a class="menuLink" href="#work">Work</a></li>
-                    <li><a class="menuLink" href="#aboutMe">About Me</a></li>
-                    <li><a class="menuLink" href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-            <script src="assets/scripts/script.js"></script>
-        </div>
-    </aside>
-    <div style="height: 105px; display: block; background-color: black;"></div>
-    <section id="intro" class="intro mainBg">
-        <div>
-            <img class="meImg" src="assets/Images/meImg.png" alt="It's a photo of myself">
-        </div>
-        <div id="resume" class="resume main">
-            <h2 class="myName">Hey, it's <span>Bruno</span></h2>
-            <h3 class="TypingText">I'm a <span></span></h3><br>
-            <p>Hello! 👋<br>My name is Bruno, but you can call me 'Grandon'. I'm 28 years old from Brazil. I'm a QA
-                tester and web developer.</p>
-            <p>I felt in love with technology/programming in University, and now i enjoy to create and test softwares,
-                sites and mobile app.</p><br>
-            <div class="cIcon">
-                <a href="https://www.linkedin.com/in/bruno-santos4930/" target="_blank"><abbr title="Linkedin"><i
-                            class="fa fa-linkedin-square"></i></abbr></a>
-                <a href=https://www.instagram.com/brun0santoss/" target="_blank"><abbr title="Instagram"><i
-                            class="fa fa-instagram"></i></abbr></a>
-                <a href="https://github.com/grandonbr" target="_blank"><abbr title="Github"><i
-                            class="fa fa-github"></i></abbr></a>
-            </div>
-            <div class="hireContent">
-                <a href="#contact">Hire me!</a>
-            </div>
-        </div>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-crimson selection:text-on-crimson">
+  <div class="min-h-screen flex flex-col bg-dark-surface">
 
-    </section>
-    <section id="work" class="work secondBg">
-        <h1>My projets</h1>
-        <div class="projets">
-            <div class="hoverMeImg">
-                <img src="assets/Images/CorridaOlimpica.png"
-                    alt="Wallpapper of a game named 'corrida olímpica', with two characters running." width="580"
-                    height="290">
-                <h3 class="h3Project">Corrida Olímpica</h3>
-                <p>That's my firts game, made it in University. It's a infinite runner's game created in construct 2 for
-                    the olympics games.
-                    Using a little of JavaScript and Game Design concepts.</p>
-            </div>
-            <div class="hoverMeImg">
-                <a href="https://myfirstlandingpagebr.netlify.app/" target="_blank"><img
-                        src="assets/Images/LandingPageSite.png" alt="Image of my first landing page site" width="580"
-                        height="290"></a>
-                <h3 class="h3Project">LandingPage Site</h3>
-                <p>My first LandingPage website. Made with HTML, CSS and JavaScript. In a course of JavaScript i learned
-                    how to do LandingPage sites with a great visual for users.</p>
-            </div>
-            <div class="hoverMeImg projectCard" data-project="ocr" role="button" tabindex="0" aria-haspopup="dialog"
-                aria-label="Open details of the project Document OCR System">
-                <img src="assets/Images/projects/ocr-cover.svg"
-                    alt="A scanned ID document with its fields being filled into a registration form" width="580"
-                    height="290">
-                <h3 class="h3Project">Document OCR System</h3>
-                <p>Reads photos of documents and fills the registration form by itself, built for notary offices.
-                    Click to see how it works.</p>
-            </div>
-            <div class="hoverMeImg projectCard" data-project="chatbot" role="button" tabindex="0" aria-haspopup="dialog"
-                aria-label="Open details of the project Chatbot Platform">
-                <img src="assets/Images/projects/chatbot-cover.svg"
-                    alt="A chat window where an AI agent answers a customer" width="580" height="290">
-                <h3 class="h3Project">Chatbot Platform</h3>
-                <p>An online platform to create chatbots and AI agents that answer customers on WhatsApp.
-                    Click to see how it works.</p>
-            </div>
-        </div>
-    </section>
-    <dialog id="projectModal" class="projectModal" aria-labelledby="pmTitle">
-        <button class="pmClose" type="button" aria-label="Close project details">&times;</button>
-        <div class="pmBody">
-            <div class="pmGallery">
-                <div class="pmStage">
-                    <button class="pmNav pmPrev" type="button" aria-label="Previous image">&#10094;</button>
-                    <img id="pmImage" src="" alt="">
-                    <button class="pmNav pmNext" type="button" aria-label="Next image">&#10095;</button>
-                </div>
-                <p id="pmCaption" class="pmCaption" aria-live="polite"></p>
-                <div id="pmThumbs" class="pmThumbs"></div>
-            </div>
-            <div class="pmInfo">
-                <h2 id="pmTitle"></h2>
-                <ul id="pmTags" class="pmTags"></ul>
-                <h3>What it does</h3>
-                <p id="pmWhat"></p>
-                <h3>How it was built</h3>
-                <ol id="pmSteps" class="pmSteps"></ol>
-            </div>
-        </div>
-    </dialog>
-    <section id="aboutMe" class="aboutMe mainBg">
-        <div class="padAbout">
-            <h1>About Me</h1>
-            <p>Hi! I'm Bruno, but you can call me Grandon. I'm 28 years old, based in Brazil. I am in love with
-                technology and continuous improvement. I work as a QA Tester with over 5 years of experience, ensuring
-                quality and functionality of software I also have knowledge in programming languanges such as HTML, CSS,
-                JavaScript, C#, VB.NET and SQL Server which allows me to collaborate with developers team and contribute
-                to solucion development.</p><br>
-            <p>I'm constantly seeking for learning and growth, expanding my knowledge. I speak intermediate-level
-                English and N5 certification in Japanese. I really want to continue evolving as a professional and add
-                value to the projects and teams i work with.</p>
-        </div>
-        <div class="overflowClass">
-            <div class="main-container">
-                <div class="text-wrapper left">
-                    <div class="content">
-                        <h3>Enter University</h3>
-                        <p>Entered in Catholic University(Unicap)<br>Game Design Course</p>
-                        <span class="date">2016</span>
-                    </div>
-                </div>
-                <div class="text-wrapper right">
-                    <div class="content">
-                        <h3>First Game</h3>
-                        <p>My first game using construct</p>
-                        <span class="date">2016</span>
-                    </div>
-                </div>
-                <div class="text-wrapper left">
-                    <div class="content">
-                        <h3>Joined Consulticart</h3>
-                        <p>Work as Administrative assistance</p>
-                        <span class="date">2017</span>
-                    </div>
-                </div>
-                <div class="text-wrapper right">
-                    <div class="content">
-                        <h3>Changed the role in Consulticart</h3>
-                        <p>Work as QA Tester</p>
-                        <span class="date">2019</span>
-                    </div>
-                </div>
-                <div class="text-wrapper left">
-                    <div class="content">
-                        <h3>Exchange Japan</h3>
-                        <p>Studied Japanese</p>
-                        <span class="date">2020</span>
-                    </div>
-                </div>
-                <div class="text-wrapper right">
-                    <div class="content">
-                        <h3>What's next?</h3>
-                        <p>¯\_(ツ)_/¯</p>
-                        <span class="date">?</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="contact" class="secMinum">
-        <form action="https://api.web3forms.com/submit" method="POST">
-            <input type="hidden" name="access_key" value="9e4c1368-dc55-4943-ae1f-791f76eb15df">
-            <div class="contactClass">
-                <div class="sendMeClass">
-                    <h3 style="margin: 25px; color: #f54c4c;">Contact me</h3>
-                    <div class="inputField">
-                        <input type="text" name="name" id="iName" required>
-                        <label for="iName">Your name:</label>
-                    </div>
-                    <div class="inputField">
-                        <input type="email" name="mail" id="iMail" required>
-                        <label for="iMail">Your Email:</label>
-                    </div>
-                    <div class="inputField">
-                        <textarea name="text" id="iText" required></textarea>
-                        <label for="iText">Message:</label>
-                    </div>
-                    <input type="submit" value="Submit" class="sub">
-                </div>
-                <div class="bgFoot cIcon">
-                    <a href=https://www.instagram.com/brun0santoss/" target="_blank"><abbr title="Instagram"><i
-                                class="fa fa-instagram"></i></abbr></a>
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-40 bg-dark-surface border-b border-dark-surface-container-highest">
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#intro" class="inline-flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-sm">
+          <span class="w-2.5 h-2.5 rounded-full bg-crimson" aria-hidden="true"></span>
+          <span class="font-headline text-title-lg text-dark-on-surface tracking-tight">GRANDON</span>
+        </a>
 
-                    <a href="https://www.linkedin.com/in/bruno-santos4930/" target="_blank"><abbr title="Linkedin"><i
-                                class="fa fa-linkedin-square"></i></abbr></a>
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#projects" data-nav class="font-body text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface aria-[current=true]:text-dark-on-surface border-b-2 border-transparent aria-[current=true]:border-crimson pb-1 transition-colors duration-state-change ease-state-change">Projects</a>
+          <a href="#about" data-nav class="font-body text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface aria-[current=true]:text-dark-on-surface border-b-2 border-transparent aria-[current=true]:border-crimson pb-1 transition-colors duration-state-change ease-state-change">About</a>
+          <a href="#contact" data-nav class="font-body text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface aria-[current=true]:text-dark-on-surface border-b-2 border-transparent aria-[current=true]:border-crimson pb-1 transition-colors duration-state-change ease-state-change">Contact</a>
+        </nav>
 
-                    <a href="https://github.com/grandonbr" target="_blank"><abbr title="Github"><i
-                                class="fa fa-github"></i></abbr></a>
-                </div>
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#contact" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-crimson text-on-crimson font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container hover:text-dark-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">Hire me</a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded bg-dark-surface-container text-dark-on-surface border border-dark-surface-container-highest transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden border-t border-dark-surface-container-highest bg-dark-surface-container-low px-page-margin py-gutter-md">
+        <nav aria-label="Mobile" class="flex flex-col gap-gutter-md">
+          <a href="#projects" class="font-body text-label-lg text-dark-on-surface py-1">Projects</a>
+          <a href="#about" class="font-body text-label-lg text-dark-on-surface py-1">About</a>
+          <a href="#contact" class="font-body text-label-lg text-dark-on-surface py-1">Contact</a>
+          <a href="#contact" class="inline-flex items-center justify-center px-gutter-lg py-3 rounded bg-crimson text-on-crimson font-body text-label-lg sm:hidden">Hire me</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Section -->
+      <section id="intro" class="max-w-6xl mx-auto px-page-margin py-gutter-xl md:py-section">
+        <div class="grid grid-cols-1 md:grid-cols-12 items-center gap-gutter-xl">
+          <div class="md:col-span-7 flex flex-col items-start gap-gutter-lg order-2 md:order-1">
+            <span class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-dark-surface-container text-dark-primary border border-dark-outline-variant font-label text-label-md">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">verified</span>
+              <span>QA Tester &amp; Developer</span>
+            </span>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <h1 class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance">
+                Hey, I'm Bruno <span class="text-dark-primary-container">"Grandon"</span> Costa
+              </h1>
+              <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+                I'm a 28-year-old QA Tester from Brazil with 5+ years of experience ensuring software quality, paired with hands-on web development skills in C#, JavaScript and SQL.
+              </p>
             </div>
-        </form>
-    </section>
-    <div class="toTop">
-        <a href="#"><i class="fa fa-arrow-circle-o-up"></i>TOP</a>
-    </div>
-    <footer class="footerClass">
-        <p>Made with love by: <a class="footerA" rel="nofollow" target="_blank"
-                href="https://www.linkedin.com/in/bruno-santos4930/">Bruno "Grandon" Costa<a>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#contact" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-crimson text-on-crimson font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container hover:text-dark-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">mail</span>
+                <span>Hire me</span>
+              </a>
+
+              <a href="#projects" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-dark-surface-container-high text-dark-on-surface border border-dark-surface-container-highest font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-bright focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">Explore projects</a>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm">
+              <a href="https://www.linkedin.com/in/bruno-santos4930/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">work</span>
+                <span class="font-label text-label-md">LinkedIn</span>
+              </a>
+              <a href="https://github.com/grandonbr" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">code</span>
+                <span class="font-label text-label-md">GitHub</span>
+              </a>
+              <a href="https://www.instagram.com/brun0santoss/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">photo_camera</span>
+                <span class="font-label text-label-md">Instagram</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="md:col-span-5 flex justify-center md:justify-end order-1 md:order-2">
+            <div class="relative w-44 h-44 md:w-80 md:h-80 rounded-full p-1.5 md:p-2 bg-dark-surface-container-low border border-dark-surface-container-highest">
+              <img src="assets/Images/meImg.png" alt="Portrait of Bruno Grandon Costa" width="482" height="481" class="w-full h-full object-cover rounded-full">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="bg-dark-surface-container-lowest border-y border-dark-surface-container-highest py-gutter-xl md:py-section">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-dark-primary">SELECTED WORK</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface">My Projects</h2>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface-variant max-w-md">
+              From automated document workflows for notary offices to conversational AI platforms and early game design.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 items-stretch gap-gutter-lg">
+
+            <!-- Project 1: Document OCR System -->
+            <article data-project="ocr" class="flex flex-col h-full rounded-lg bg-dark-surface-container-low border border-dark-surface-container-highest overflow-hidden cursor-pointer transition-colors duration-state-change ease-state-change hover:border-dark-outline">
+              <div class="aspect-video w-full bg-dark-surface-container overflow-hidden">
+                <img src="assets/Images/projects/ocr-cover.svg" alt="A scanned ID document whose fields are filled into a registration form" width="1160" height="580" loading="lazy" class="w-full h-full object-cover">
+              </div>
+              <div class="flex flex-col flex-1 justify-between gap-gutter-md p-gutter-lg">
+                <div class="flex flex-col gap-gutter-sm">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-body text-title-lg text-dark-on-surface">Document OCR System</h3>
+                    <p class="font-body text-body-sm text-dark-on-surface-variant">Automated registration for notary offices</p>
+                  </header>
+                  <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                    Reads photos of identity documents and fills in the registration form automatically, with a confidence score for each field.
+                  </p>
+                </div>
+                <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-md border-t border-dark-surface-container-highest">
+                  <span class="font-label text-label-sm text-dark-primary">VB.NET · ASP.NET Core · SQL Server</span>
+                  <button type="button" data-open="ocr" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-sm">
+                    <span>View case study</span>
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Project 2: Chatbot Platform -->
+            <article data-project="chatbot" class="flex flex-col h-full rounded-lg bg-dark-surface-container-low border border-dark-surface-container-highest overflow-hidden cursor-pointer transition-colors duration-state-change ease-state-change hover:border-dark-outline">
+              <div class="aspect-video w-full bg-dark-surface-container overflow-hidden">
+                <img src="assets/Images/projects/chatbot-cover.svg" alt="A chat window where an AI agent answers a customer" width="1160" height="580" loading="lazy" class="w-full h-full object-cover">
+              </div>
+              <div class="flex flex-col flex-1 justify-between gap-gutter-md p-gutter-lg">
+                <div class="flex flex-col gap-gutter-sm">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-body text-title-lg text-dark-on-surface">Chatbot Platform</h3>
+                    <p class="font-body text-body-sm text-dark-on-surface-variant">AI customer support for WhatsApp</p>
+                  </header>
+                  <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                    An online platform to build chatbots and AI agents that answer customers on WhatsApp, connected to other tools.
+                  </p>
+                </div>
+                <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-md border-t border-dark-surface-container-highest">
+                  <span class="font-label text-label-sm text-dark-primary">AI Agents · WhatsApp · Integrations</span>
+                  <button type="button" data-open="chatbot" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-sm">
+                    <span>View case study</span>
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Project 3: Landing Page Site -->
+            <article class="flex flex-col h-full rounded-lg bg-dark-surface-container-low border border-dark-surface-container-highest overflow-hidden transition-colors duration-state-change ease-state-change hover:border-dark-outline">
+              <div class="aspect-video w-full bg-dark-surface-container overflow-hidden">
+                <img src="assets/Images/LandingPageSite.png" alt="Screenshot of my first landing page website" width="1904" height="942" loading="lazy" class="w-full h-full object-cover">
+              </div>
+              <div class="flex flex-col flex-1 justify-between gap-gutter-md p-gutter-lg">
+                <div class="flex flex-col gap-gutter-sm">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-body text-title-lg text-dark-on-surface">Landing Page Website</h3>
+                    <p class="font-body text-body-sm text-dark-on-surface-variant">Front-end fundamentals &amp; visual layout</p>
+                  </header>
+                  <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                    My first landing page, made with HTML, CSS and JavaScript during a JavaScript course, focused on a great visual for users.
+                  </p>
+                </div>
+                <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-md border-t border-dark-surface-container-highest">
+                  <span class="font-label text-label-sm text-dark-primary">HTML · CSS · JavaScript</span>
+                  <a href="https://myfirstlandingpagebr.netlify.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-sm">
+                    <span>Open live site</span>
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Project 4: Corrida Olímpica -->
+            <article data-project="corrida" class="flex flex-col h-full rounded-lg bg-dark-surface-container-low border border-dark-surface-container-highest overflow-hidden cursor-pointer transition-colors duration-state-change ease-state-change hover:border-dark-outline">
+              <div class="aspect-video w-full bg-dark-surface-container overflow-hidden">
+                <img src="assets/Images/CorridaOlimpica.png" alt="Wallpaper of the game Corrida Olímpica, with two characters running" width="1031" height="578" loading="lazy" class="w-full h-full object-cover">
+              </div>
+              <div class="flex flex-col flex-1 justify-between gap-gutter-md p-gutter-lg">
+                <div class="flex flex-col gap-gutter-sm">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-body text-title-lg text-dark-on-surface">Corrida Olímpica</h3>
+                    <p class="font-body text-body-sm text-dark-on-surface-variant">University game design project</p>
+                  </header>
+                  <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                    My first game, made at university: an infinite runner created in Construct 2 for the Olympic Games.
+                  </p>
+                </div>
+                <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-md border-t border-dark-surface-container-highest">
+                  <span class="font-label text-label-sm text-dark-primary">Construct 2 · JavaScript · Game Design</span>
+                  <button type="button" data-open="corrida" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-sm">
+                    <span>View details</span>
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- About & Timeline Section -->
+      <section id="about" class="max-w-6xl mx-auto px-page-margin py-gutter-xl md:py-section">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+
+          <!-- Left: Bio & Skills -->
+          <div class="md:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-dark-primary">BACKGROUND</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface">About Me</h2>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md max-w-prose">
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Hi! I'm Bruno, but you can call me Grandon. I'm 28 years old, based in Brazil, and in love with technology and continuous improvement. I work as a QA Tester with over 5 years of experience, ensuring the quality and functionality of software.
+              </p>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                I also know HTML, CSS, JavaScript, C#, VB.NET and SQL Server, which lets me collaborate with developer teams and contribute to solution development. I speak intermediate English and have the N5 certification in Japanese. I'm always looking to learn and grow.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm pt-gutter-sm">
+              <h3 class="font-body text-title-md text-dark-on-surface">Core Stack &amp; Languages</h3>
+              <ul class="flex flex-wrap gap-gutter-sm">
+                <li class="inline-flex items-center px-3 py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface border border-dark-surface-container-highest font-label text-label-md">QA Testing</li>
+                <li class="inline-flex items-center px-3 py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface border border-dark-surface-container-highest font-label text-label-md">HTML &amp; CSS</li>
+                <li class="inline-flex items-center px-3 py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface border border-dark-surface-container-highest font-label text-label-md">JavaScript</li>
+                <li class="inline-flex items-center px-3 py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface border border-dark-surface-container-highest font-label text-label-md">C#</li>
+                <li class="inline-flex items-center px-3 py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface border border-dark-surface-container-highest font-label text-label-md">VB.NET</li>
+                <li class="inline-flex items-center px-3 py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface border border-dark-surface-container-highest font-label text-label-md">SQL Server</li>
+                <li class="inline-flex items-center px-3 py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface border border-dark-surface-container-highest font-label text-label-md">English (Intermediate)</li>
+                <li class="inline-flex items-center px-3 py-1.5 rounded-full bg-dark-surface-container text-dark-on-surface border border-dark-surface-container-highest font-label text-label-md">Japanese (JLPT N5)</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right: Career Timeline -->
+          <div class="md:col-span-6 flex flex-col gap-gutter-md">
+            <h3 class="font-body text-title-lg text-dark-on-surface">Journey &amp; Milestones</h3>
+            <ol class="flex flex-col gap-gutter-md">
+              <li class="flex items-start gap-gutter-md p-gutter-md rounded-lg bg-dark-surface-container-low border border-dark-surface-container-highest">
+                <span class="font-label text-label-md text-dark-primary shrink-0 w-20 pt-0.5">?</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h4 class="font-body text-title-md text-dark-on-surface">What's next?</h4>
+                  <p class="font-body text-body-sm text-dark-on-surface-variant">¯\_(ツ)_/¯</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-gutter-md p-gutter-md rounded-lg bg-dark-surface-container-low border border-dark-surface-container-highest">
+                <span class="font-label text-label-md text-dark-primary shrink-0 w-20 pt-0.5">2020</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h4 class="font-body text-title-md text-dark-on-surface">Exchange in Japan</h4>
+                  <p class="font-body text-body-sm text-dark-on-surface-variant">Studied Japanese.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-gutter-md p-gutter-md rounded-lg bg-dark-surface-container-low border border-dark-surface-container-highest">
+                <span class="font-label text-label-md text-dark-primary shrink-0 w-20 pt-0.5">2019</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h4 class="font-body text-title-md text-dark-on-surface">QA Tester · Consulticart</h4>
+                  <p class="font-body text-body-sm text-dark-on-surface-variant">Changed roles and started working as a QA Tester.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-gutter-md p-gutter-md rounded-lg bg-dark-surface-container-low border border-dark-surface-container-highest">
+                <span class="font-label text-label-md text-dark-primary shrink-0 w-20 pt-0.5">2017</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h4 class="font-body text-title-md text-dark-on-surface">Joined Consulticart</h4>
+                  <p class="font-body text-body-sm text-dark-on-surface-variant">Started as an Administrative Assistant.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-gutter-md p-gutter-md rounded-lg bg-dark-surface-container-low border border-dark-surface-container-highest">
+                <span class="font-label text-label-md text-dark-primary shrink-0 w-20 pt-0.5">2016</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h4 class="font-body text-title-md text-dark-on-surface">Unicap · Game Design</h4>
+                  <p class="font-body text-body-sm text-dark-on-surface-variant">Entered Catholic University (Unicap) in the Game Design course and made my first game in Construct.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="bg-dark-surface-container-lowest border-t border-dark-surface-container-highest py-gutter-xl md:py-section">
+        <div class="max-w-6xl mx-auto px-page-margin">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-start">
+
+            <!-- Left: Direct Channels -->
+            <div class="md:col-span-5 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-dark-primary">GET IN TOUCH</span>
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface">Let's work together</h2>
+              </div>
+
+              <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose text-pretty">
+                Looking for a detail-oriented QA Tester or Web Developer? Send a message or reach out directly on LinkedIn.
+              </p>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <a href="https://www.linkedin.com/in/bruno-santos4930/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-gutter-md px-gutter-md py-3 rounded bg-dark-surface-container-high text-dark-on-surface border border-dark-surface-container-highest font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-bright focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                  <span class="font-label text-label-md">LinkedIn</span>
+                  <span class="material-symbols-outlined text-body-lg text-dark-primary" aria-hidden="true">open_in_new</span>
+                </a>
+                <a href="https://github.com/grandonbr" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-gutter-md px-gutter-md py-3 rounded bg-dark-surface-container-high text-dark-on-surface border border-dark-surface-container-highest font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-bright focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                  <span class="font-label text-label-md">GitHub</span>
+                  <span class="material-symbols-outlined text-body-lg text-dark-primary" aria-hidden="true">open_in_new</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right: Labeled Contact Form -->
+            <div class="md:col-span-7">
+              <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="flex flex-col gap-gutter-md p-gutter-lg md:p-gutter-xl rounded-lg bg-dark-surface-container-low border border-dark-surface-container-highest">
+                <input type="hidden" name="access_key" value="9e4c1368-dc55-4943-ae1f-791f76eb15df">
+                <input type="hidden" name="subject" value="New message from the portfolio">
+                <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                <label class="flex flex-col gap-gutter-xs w-full">
+                  <span class="font-label text-label-md text-dark-on-surface">Your name</span>
+                  <input type="text" name="name" required autocomplete="name" placeholder="e.g. Alex Rivera" class="w-full px-gutter-md py-3 rounded bg-dark-surface-container-lowest text-dark-on-surface placeholder-dark-outline border border-dark-surface-container-highest font-body text-body-md focus:outline-none focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs w-full">
+                  <span class="font-label text-label-md text-dark-on-surface">Email address</span>
+                  <div class="relative flex items-center">
+                    <span aria-hidden="true" class="absolute left-3 text-dark-outline flex items-center pointer-events-none">
+                      <span class="material-symbols-outlined text-body-lg">mail</span>
+                    </span>
+                    <input type="email" name="email" required autocomplete="email" placeholder="you@company.com" inputmode="email" class="w-full pl-10 pr-gutter-md py-3 rounded bg-dark-surface-container-lowest text-dark-on-surface placeholder-dark-outline border border-dark-surface-container-highest font-body text-body-md focus:outline-none focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+                  </div>
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs w-full">
+                  <span class="font-label text-label-md text-dark-on-surface">Message</span>
+                  <textarea name="message" rows="4" required placeholder="Tell me about your project or QA team needs..." class="w-full px-gutter-md py-3 rounded bg-dark-surface-container-lowest text-dark-on-surface placeholder-dark-outline border border-dark-surface-container-highest font-body text-body-md focus:outline-none focus:border-dark-primary focus:ring-1 focus:ring-dark-primary resize-y"></textarea>
+                </label>
+
+                <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs">
+                  <button type="submit" id="contact-submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-crimson text-on-crimson font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container hover:text-dark-on-primary-container disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                    <span>Send message</span>
+                    <span class="material-symbols-outlined text-body-lg" aria-hidden="true">send</span>
+                  </button>
+                  <p id="form-feedback" role="status" class="font-body text-body-sm text-dark-tertiary"></p>
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="bg-dark-surface border-t border-dark-surface-container-highest pt-gutter-lg pb-24">
+      <div class="max-w-6xl mx-auto px-page-margin flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <p class="font-body text-body-sm text-dark-on-surface-variant">
+          Made by <a href="https://www.linkedin.com/in/bruno-santos4930/" target="_blank" rel="noopener noreferrer" class="text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change">Bruno "Grandon" Costa</a> · © 2026
         </p>
-        <p><i class="fa fa-copyright"></i> Copyright 2024 Bruno Costa</p>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="https://www.linkedin.com/in/bruno-santos4930/" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface">LinkedIn</a>
+          <a href="https://github.com/grandonbr" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface">GitHub</a>
+          <a href="https://www.instagram.com/brun0santoss/" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface">Instagram</a>
+        </div>
+      </div>
     </footer>
+
+  </div>
+
+  <!-- Floating Scroll-to-Top (visible only after scrolling) -->
+  <button id="scroll-top-btn" type="button" aria-label="Scroll to top" class="hidden fixed bottom-6 right-6 z-40 items-center justify-center w-11 h-11 rounded bg-dark-surface-container text-dark-on-surface border border-dark-surface-container-highest transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high hover:text-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+    <span class="material-symbols-outlined" aria-hidden="true">arrow_upward</span>
+  </button>
+
+  <!-- Project Details Modal -->
+  <dialog id="projectModal" aria-labelledby="pmTitle" class="m-auto p-0 w-[min(1040px,94vw)] max-h-[92vh] overflow-hidden rounded-lg border border-dark-surface-container-highest bg-dark-surface-container-low text-dark-on-surface backdrop:bg-dark-surface-container-lowest/80 open:flex open:flex-col open:animate-surface-enter motion-reduce:animate-none">
+    <div class="flex items-start justify-between gap-gutter-md p-gutter-lg pb-gutter-md border-b border-dark-surface-container-highest">
+      <div class="flex flex-col gap-gutter-xs min-w-0">
+        <span id="pmStack" class="font-label text-label-sm text-dark-primary"></span>
+        <h3 id="pmTitle" class="font-headline text-headline-md text-dark-on-surface"></h3>
+      </div>
+      <button type="button" data-close aria-label="Close project details" class="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded bg-dark-surface-container text-dark-on-surface border border-dark-surface-container-highest transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+    </div>
+
+    <div id="pmBody" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg p-gutter-lg overflow-y-auto">
+      <div class="min-w-0 flex flex-col gap-gutter-sm md:sticky md:top-0 md:self-start">
+        <div class="relative">
+          <img id="pmImage" src="" alt="" class="block w-full aspect-[2/1] object-contain rounded bg-dark-surface-container-lowest border border-dark-surface-container-highest">
+          <button type="button" id="pmPrev" aria-label="Previous image" class="absolute left-2 top-1/2 -translate-y-1/2 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface/80 text-dark-on-surface hover:bg-crimson focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <span class="material-symbols-outlined" aria-hidden="true">chevron_left</span>
+          </button>
+          <button type="button" id="pmNext" aria-label="Next image" class="absolute right-2 top-1/2 -translate-y-1/2 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface/80 text-dark-on-surface hover:bg-crimson focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+          </button>
+        </div>
+        <p id="pmCaption" aria-live="polite" class="font-body text-body-sm text-dark-on-surface-variant"></p>
+        <div id="pmThumbs" class="flex gap-gutter-sm"></div>
+      </div>
+
+      <div class="min-w-0 flex flex-col gap-gutter-lg">
+        <ul id="pmTags" class="flex flex-wrap gap-gutter-sm"></ul>
+
+        <section class="flex flex-col gap-gutter-sm">
+          <h4 class="font-body text-title-md text-dark-on-surface">What it does</h4>
+          <p id="pmWhat" class="font-body text-body-md text-dark-on-surface-variant text-pretty"></p>
+        </section>
+
+        <section id="pmHow" class="flex flex-col gap-gutter-sm">
+          <h4 class="font-body text-title-md text-dark-on-surface">How it was built</h4>
+          <ol id="pmSteps" class="flex flex-col gap-gutter-md list-decimal pl-6 marker:text-dark-primary marker:font-label"></ol>
+        </section>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="assets/scripts/script.js"></script>
 </body>
 
 </html>
