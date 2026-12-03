@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 580" role="img" aria-label="Annual readjustment: pending clients, applied percentage, history and undo">
+  <rect width="1160" height="580" fill="#0e0e15"/>
+  <defs><marker id="ar" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1 1 L10 6 L1 11" fill="none" stroke="#ff3f3f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="580" y="60" fill="#f0e6e6" font-size="32" font-weight="bold">How the annual readjustment works</text>
+    <g fill="#181822" stroke="#ff3f3f" stroke-width="3">
+      <rect x="40" y="170" width="240" height="150" rx="16"/>
+      <rect x="350" y="170" width="240" height="150" rx="16"/>
+      <rect x="660" y="170" width="240" height="150" rx="16"/>
+    </g>
+    <rect x="950" y="170" width="170" height="150" rx="16" fill="#1c2a21" stroke="#2fb467" stroke-width="3"/>
+    <g fill="#f0e6e6" font-size="22" font-weight="bold">
+      <text x="160" y="222">1. Find who</text><text x="160" y="250">is due</text>
+      <text x="470" y="222">2. Apply the</text><text x="470" y="250">percentage</text>
+      <text x="780" y="222">3. Save the</text><text x="780" y="250">history</text>
+      <text x="1035" y="222">4. Excel</text><text x="1035" y="250">report</text>
+    </g>
+    <g fill="#b9b4b4" font-size="17">
+      <text x="160" y="286">warning in the list</text><text x="160" y="308">for pending clients</text>
+      <text x="470" y="286">licenses and backup,</text><text x="470" y="308">each with own date</text>
+      <text x="780" y="286">before, after, %, date</text><text x="780" y="308">(can be undone)</text>
+      <text x="1035" y="296">per client</text>
+    </g>
+    <g stroke="#ff3f3f" stroke-width="5" fill="none" marker-end="url(#ar)" stroke-linecap="round">
+      <path d="M285 245 H342"/><path d="M595 245 H652"/><path d="M905 245 H942"/>
+    </g>
+    <rect x="40" y="380" width="1080" height="130" rx="16" fill="#15151d" stroke="#2a2a38" stroke-width="2"/>
+    <text x="70" y="425" fill="#f0e6e6" font-size="22" font-weight="bold" text-anchor="start">Licenses and backup plans are readjusted separately,</text>
+    <text x="70" y="456" fill="#f0e6e6" font-size="22" font-weight="bold" text-anchor="start">so each one keeps its own history and calendar.</text>
+    <text x="70" y="490" fill="#b9b4b4" font-size="18" text-anchor="start">The financial summary adds up systems, licenses, backup and the total monthly fee.</text>
+    <text x="1130" y="565" fill="#6d6666" font-size="14" text-anchor="end">Illustrative image</text>
+  </g>
+</svg>

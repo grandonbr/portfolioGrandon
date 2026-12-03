@@ -47,6 +47,41 @@
                 { src: IMG + 'chatbot-plans.svg', alt: 'Five plan tiers from Free to Enterprise', caption: 'Plans grow with AI messages.' }
             ]
         },
+        notary: {
+            title: 'Notary Office Management System',
+            stack: 'NFS-e issuing and control of clients, licenses and readjustments',
+            tags: ['C#', 'WPF', 'XAML', 'SQL Server', 'Entity Framework 6', 'LINQ', 'ADO.NET', 'XML', 'REST API', 'JSON', 'Digital certificates', 'DPAPI', 'ClosedXML'],
+            what: 'A desktop system for the notary-office segment, developed in two separate modules to keep the work organized. ' +
+                'Module 1 prepares, signs and issues service invoices (NFS-e) through the national API, with no manual typing of the many fields a tax document needs. ' +
+                'Module 2 manages clients, software licenses and backup plans, and applies the annual price readjustment. ' +
+                'Together they cut mistakes, rework and the time spent on tasks that used to be manual.',
+            steps: [
+                { group: 'Module 1 · NFS-e issuing' },
+                ['The data comes from the system itself.', 'The module reads each office\'s registration and financial data from SQL Server (Entity Framework 6), so nobody retypes provider, customer, address, CNPJ/CPF, services and amounts.'],
+                ['The tax document builds itself.', 'It generates the DPS XML dynamically, already filled in with that data.'],
+                ['Signed with a digital certificate.', 'The XML is signed with an A1 digital certificate before it is sent.'],
+                ['The certificate password stays protected.', 'The password is encrypted with Windows DPAPI, so it is not saved as plain text.'],
+                ['Talking to the national API.', 'The module sends the document to the national NFS-e API (REST and JSON) and reads the answer.'],
+                ['Every invoice has a status.', 'Invoices can be registered, searched and updated, and followed as pending, issued, canceled or error.'],
+                ['Inside the system the office already uses.', 'The screens are WPF, added to the existing system and designed to be quick and simple to operate.'],
+                { group: 'Module 2 · Clients, licenses and readjustments' },
+                ['From manual control to a database.', 'Contracts, licenses and backup plans were controlled by hand. Now they live in organized tables with register, edit, delete and history.'],
+                ['Licenses and backup plans.', 'Licenses are controlled by system, with quantity, values and the date of hiring or addendum. Backup plans have their own values and dates.'],
+                ['Annual readjustment, automatic.', 'The percentage is calculated and applied to licenses and to backups separately, each with its own history and calendar.'],
+                ['Nothing gets lost.', 'Every readjustment saves the old value, the new value, the percentage and the date. If something is wrong, it can be undone.'],
+                ['Warnings for pending clients.', 'The main list shows with a visual alert which clients still need a readjustment.'],
+                ['Excel reports.', 'One spreadsheet per client, organized by readjustment, with quantities, previous values, applied readjustment and new values (ClosedXML).'],
+                ['Rescuing old data.', 'Commercial information was stored as free text in a notes field. I wrote a migration that reads that text and turns it into data in the new tables.'],
+                ['Safe saving.', 'Entity Framework, LINQ queries, transactions and relationships between entities keep the data consistent and the system easy to maintain.'],
+                ['A clear financial summary.', 'The system adds up the amounts per system, licenses, backup and the total monthly fee.']
+            ],
+            images: [
+                { src: IMG + 'notary-cover.svg', alt: 'Two modules side by side: NFS-e issuing with invoice statuses, and licenses with readjusted values', caption: 'The two modules of the system.' },
+                { src: IMG + 'notary-nfse-flow.svg', alt: 'Flow from office data to DPS XML, digital signature, national API and invoice status', caption: 'Module 1: from the database to an issued invoice.' },
+                { src: IMG + 'notary-readjust.svg', alt: 'Steps of the annual readjustment: find pending clients, apply the percentage, save history, Excel report', caption: 'Module 2: how the annual readjustment works.' },
+                { src: IMG + 'notary-migration.svg', alt: 'Free-text notes being converted into licenses, backup plans and readjustment history tables', caption: 'Module 2: old notes become organized tables.' }
+            ]
+        },
         corrida: {
             title: 'Corrida Olímpica',
             stack: 'University game design project',
@@ -161,11 +196,22 @@
 
             var steps = document.getElementById('pmSteps');
             steps.textContent = '';
+            var list = null;
+            var newList = function () {
+                list = el('ol', 'flex flex-col gap-gutter-md list-decimal pl-6 marker:text-dark-primary marker:font-label');
+                steps.appendChild(list);
+            };
             current.steps.forEach(function (s) {
+                if (s.group) {
+                    steps.appendChild(el('h5', 'font-label text-label-md text-dark-primary uppercase', s.group));
+                    newList();
+                    return;
+                }
+                if (!list) newList();
                 var li = el('li', 'font-body text-body-md text-dark-on-surface-variant');
                 li.appendChild(el('strong', 'font-semibold text-dark-on-surface', s[0]));
                 li.appendChild(document.createTextNode(' ' + s[1]));
-                steps.appendChild(li);
+                list.appendChild(li);
             });
             document.getElementById('pmHow').classList.toggle('hidden', current.steps.length === 0);
 

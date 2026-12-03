@@ -132,6 +132,32 @@
 
           <div class="grid grid-cols-1 md:grid-cols-2 items-stretch gap-gutter-lg">
 
+            <!-- Featured project: Notary Office Management System (2 modules) -->
+            <article data-project="notary" class="md:col-span-2 flex flex-col md:flex-row h-full rounded-lg bg-dark-surface-container-low border border-dark-surface-container-highest overflow-hidden cursor-pointer transition-colors duration-state-change ease-state-change hover:border-dark-outline">
+              <div class="aspect-video md:aspect-auto md:w-1/2 shrink-0 bg-dark-surface-container overflow-hidden">
+                <img src="assets/Images/projects/notary-cover.svg" alt="Two modules side by side: NFS-e issuing with invoice statuses, and licenses with readjusted values" width="1160" height="580" loading="lazy" class="w-full h-full object-cover">
+              </div>
+              <div class="flex flex-col flex-1 justify-between gap-gutter-md p-gutter-lg">
+                <div class="flex flex-col gap-gutter-sm">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-dark-primary">FEATURED · 2 MODULES</span>
+                    <h3 class="font-body text-title-lg text-dark-on-surface">Notary Office Management System</h3>
+                    <p class="font-body text-body-sm text-dark-on-surface-variant">NFS-e issuing and control of clients, licenses and readjustments</p>
+                  </header>
+                  <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                    A desktop system built in two modules. One issues invoices (NFS-e) through the national API, with the XML filled in and signed automatically. The other controls clients, licenses, backup plans and annual readjustments, replacing manual spreadsheets with a database.
+                  </p>
+                </div>
+                <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-md border-t border-dark-surface-container-highest">
+                  <span class="font-label text-label-sm text-dark-primary">C# · WPF · SQL Server · Entity Framework 6</span>
+                  <button type="button" data-open="notary" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-sm">
+                    <span>View case study</span>
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
             <!-- Project 1: Document OCR System -->
             <article data-project="ocr" class="flex flex-col h-full rounded-lg bg-dark-surface-container-low border border-dark-surface-container-highest overflow-hidden cursor-pointer transition-colors duration-state-change ease-state-change hover:border-dark-outline">
               <div class="aspect-video w-full bg-dark-surface-container overflow-hidden">
@@ -431,7 +457,7 @@
           </button>
         </div>
         <p id="pmCaption" aria-live="polite" class="font-body text-body-sm text-dark-on-surface-variant"></p>
-        <div id="pmThumbs" class="flex gap-gutter-sm"></div>
+        <div id="pmThumbs" class="flex flex-wrap gap-gutter-sm"></div>
       </div>
 
       <div class="min-w-0 flex flex-col gap-gutter-lg">
@@ -444,7 +470,7 @@
 
         <section id="pmHow" class="flex flex-col gap-gutter-sm">
           <h4 class="font-body text-title-md text-dark-on-surface">How it was built</h4>
-          <ol id="pmSteps" class="flex flex-col gap-gutter-md list-decimal pl-6 marker:text-dark-primary marker:font-label"></ol>
+          <div id="pmSteps" class="flex flex-col gap-gutter-lg"></div>
         </section>
       </div>
     </div>
