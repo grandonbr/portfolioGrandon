@@ -102,6 +102,104 @@
         return n;
     }
 
+    /* ---------- Language (English / Portuguese-BR) ---------- */
+    var LANG_KEY = 'portfolio-lang';
+    var PT = (window.I18N && window.I18N.pt) || { strings: {}, projects: {} };
+    var lang = 'en';
+    var textOrig = new WeakMap();
+    var attrOrig = new WeakMap();
+    var origTitle = document.title;
+    var metaDesc = document.querySelector('meta[name="description"]');
+    var origDesc = metaDesc ? metaDesc.getAttribute('content') : '';
+
+    // translates a string made in script.js (English is the key)
+    function T(s) {
+        return lang === 'pt' && PT.strings[s] ? PT.strings[s] : s;
+    }
+
+    function norm(s) { return s.replace(/\s+/g, ' ').trim(); }
+
+    function applyLang() {
+        var pt = lang === 'pt';
+        var nodes = [];
+        var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+        var n;
+        while ((n = walker.nextNode())) nodes.push(n);
+
+        nodes.forEach(function (node) {
+            var par = node.parentElement;
+            // [data-dyn] = filled by script.js in the right language on its own
+            if (!par || par.closest('script, style, [data-dyn]')) return;
+            var orig = textOrig.get(node);
+            if (orig === undefined) { orig = node.nodeValue; textOrig.set(node, orig); }
+            var key = norm(orig);
+            if (!key) return;
+            if (pt && PT.strings[key]) {
+                node.nodeValue = orig.match(/^\s*/)[0] + PT.strings[key] + orig.match(/\s*$/)[0];
+            } else {
+                node.nodeValue = orig;
+            }
+        });
+
+        Array.prototype.forEach.call(document.querySelectorAll('[alt], [aria-label], [placeholder]'), function (elm) {
+            if (elm.closest('[data-dyn]')) return;
+            var saved = attrOrig.get(elm);
+            if (!saved) { saved = {}; attrOrig.set(elm, saved); }
+            ['alt', 'aria-label', 'placeholder'].forEach(function (a) {
+                if (!elm.hasAttribute(a)) return;
+                if (saved[a] === undefined) saved[a] = elm.getAttribute(a);
+                var key = norm(saved[a]);
+                elm.setAttribute(a, pt && PT.strings[key] ? PT.strings[key] : saved[a]);
+            });
+        });
+
+        document.title = pt && PT.strings[norm(origTitle)] ? PT.strings[norm(origTitle)] : origTitle;
+        if (metaDesc) metaDesc.setAttribute('content', pt && PT.strings[norm(origDesc)] ? PT.strings[norm(origDesc)] : origDesc);
+        document.documentElement.lang = pt ? 'pt-BR' : 'en';
+        Array.prototype.forEach.call(document.querySelectorAll('[data-lang]'), function (b) {
+            b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang));
+        });
+    }
+
+    function setLang(l, save) {
+        lang = l === 'pt' ? 'pt' : 'en';
+        var fb = document.getElementById('form-feedback');
+        if (fb) fb.textContent = ''; // an old message would stay in the previous language
+        applyLang();
+        if (save) {
+            try { localStorage.setItem(LANG_KEY, lang); } catch (e) { /* storage blocked: ignore */ }
+        }
+    }
+
+    // project content in the current language
+    function localized(key) {
+        var base = PROJECTS[key];
+        var tr = lang === 'pt' && PT.projects[key];
+        if (!base || !tr) return base;
+        return {
+            title: tr.title || base.title,
+            stack: tr.stack || base.stack,
+            tags: base.tags,
+            what: tr.what || base.what,
+            steps: tr.steps || base.steps,
+            images: base.images.map(function (im, i) {
+                var t = tr.images && tr.images[i];
+                return { src: im.src, alt: (t && t.alt) || im.alt, caption: (t && t.caption) || im.caption };
+            })
+        };
+    }
+
+    (function initLang() {
+        var saved = null;
+        try { saved = localStorage.getItem(LANG_KEY); } catch (e) { /* ignore */ }
+        var first = saved === 'pt' || saved === 'en' ? saved : ((navigator.language || '').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en');
+        setLang(first, false);
+        document.addEventListener('click', function (e) {
+            var b = e.target.closest('[data-lang]');
+            if (b) setLang(b.getAttribute('data-lang'), true);
+        });
+    })();
+
     /* ---------- Mobile menu ---------- */
     var menuBtn = document.getElementById('mobile-menu-btn');
     var menu = document.getElementById('mobile-menu');
@@ -180,7 +278,7 @@
         };
 
         var open = function (key, trigger) {
-            current = PROJECTS[key];
+            current = localized(key);
             if (!current) return;
             lastTrigger = trigger;
 
@@ -224,7 +322,7 @@
                 current.images.forEach(function (im, k) {
                     var b = el('button', 'w-24 shrink-0 overflow-hidden rounded border border-dark-surface-container-highest opacity-60 aria-[current=true]:opacity-100 aria-[current=true]:border-dark-primary hover:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary');
                     b.type = 'button';
-                    b.setAttribute('aria-label', 'Show image ' + (k + 1));
+                    b.setAttribute('aria-label', T('Show image') + ' ' + (k + 1));
                     var t = el('img', 'block w-full aspect-[2/1] object-cover');
                     t.src = im.src;
                     t.alt = '';
@@ -280,7 +378,7 @@
         form.addEventListener('submit', function (e) {
             e.preventDefault();
             submitBtn.disabled = true;
-            say('Sending...', true);
+            say(T('Sending...'), true);
             fetch(form.action, {
                 method: 'POST',
                 headers: { Accept: 'application/json' },
@@ -289,10 +387,10 @@
                 return res.json().then(function (data) { return { ok: res.ok && data.success, data: data }; });
             }).then(function (r) {
                 if (!r.ok) throw new Error('send failed');
-                say('Message sent! I will reply soon.', true);
+                say(T('Message sent! I will reply soon.'), true);
                 form.reset();
             }).catch(function () {
-                say('Something went wrong. Please try again or message me on LinkedIn.', false);
+                say(T('Something went wrong. Please try again or message me on LinkedIn.'), false);
             }).then(function () {
                 submitBtn.disabled = false;
             });

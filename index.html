@@ -45,6 +45,11 @@
         </nav>
 
         <div class="flex items-center gap-gutter-sm">
+          <div role="group" aria-label="Language" class="inline-flex overflow-hidden rounded border border-dark-surface-container-highest bg-dark-surface-container">
+            <button type="button" data-lang="en" lang="en" title="English" aria-pressed="true" class="inline-flex items-center justify-center w-11 h-11 sm:h-10 font-label text-label-md text-dark-on-surface-variant transition-colors duration-state-change ease-state-change hover:text-dark-on-surface aria-pressed:bg-crimson aria-pressed:text-on-crimson focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-dark-primary">EN</button>
+            <button type="button" data-lang="pt" lang="pt-BR" title="Português (Brasil)" aria-pressed="false" class="inline-flex items-center justify-center w-11 h-11 sm:h-10 font-label text-label-md text-dark-on-surface-variant transition-colors duration-state-change ease-state-change hover:text-dark-on-surface aria-pressed:bg-crimson aria-pressed:text-on-crimson focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-dark-primary">PT</button>
+          </div>
+
           <a href="#contact" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-crimson text-on-crimson font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container hover:text-dark-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">Hire me</a>
 
           <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded bg-dark-surface-container text-dark-on-surface border border-dark-surface-container-highest transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
@@ -402,7 +407,7 @@
                     <span>Send message</span>
                     <span class="material-symbols-outlined text-body-lg" aria-hidden="true">send</span>
                   </button>
-                  <p id="form-feedback" role="status" class="font-body text-body-sm text-dark-tertiary"></p>
+                  <p id="form-feedback" data-dyn role="status" class="font-body text-body-sm text-dark-tertiary"></p>
                 </div>
               </form>
             </div>
@@ -437,8 +442,8 @@
   <dialog id="projectModal" aria-labelledby="pmTitle" class="m-auto p-0 w-[min(1040px,94vw)] max-h-[92vh] overflow-hidden rounded-lg border border-dark-surface-container-highest bg-dark-surface-container-low text-dark-on-surface backdrop:bg-dark-surface-container-lowest/80 open:flex open:flex-col open:animate-surface-enter motion-reduce:animate-none">
     <div class="flex items-start justify-between gap-gutter-md p-gutter-lg pb-gutter-md border-b border-dark-surface-container-highest">
       <div class="flex flex-col gap-gutter-xs min-w-0">
-        <span id="pmStack" class="font-label text-label-sm text-dark-primary"></span>
-        <h3 id="pmTitle" class="font-headline text-headline-md text-dark-on-surface"></h3>
+        <span id="pmStack" data-dyn class="font-label text-label-sm text-dark-primary"></span>
+        <h3 id="pmTitle" data-dyn class="font-headline text-headline-md text-dark-on-surface"></h3>
       </div>
       <button type="button" data-close aria-label="Close project details" class="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded bg-dark-surface-container text-dark-on-surface border border-dark-surface-container-highest transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
         <span class="material-symbols-outlined" aria-hidden="true">close</span>
@@ -448,7 +453,7 @@
     <div id="pmBody" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg p-gutter-lg overflow-y-auto">
       <div class="min-w-0 flex flex-col gap-gutter-sm md:sticky md:top-0 md:self-start">
         <div class="relative">
-          <img id="pmImage" src="" alt="" class="block w-full aspect-[2/1] object-contain rounded bg-dark-surface-container-lowest border border-dark-surface-container-highest">
+          <img id="pmImage" data-dyn src="" alt="" class="block w-full aspect-[2/1] object-contain rounded bg-dark-surface-container-lowest border border-dark-surface-container-highest">
           <button type="button" id="pmPrev" aria-label="Previous image" class="absolute left-2 top-1/2 -translate-y-1/2 inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface/80 text-dark-on-surface hover:bg-crimson focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
             <span class="material-symbols-outlined" aria-hidden="true">chevron_left</span>
           </button>
@@ -456,26 +461,27 @@
             <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
           </button>
         </div>
-        <p id="pmCaption" aria-live="polite" class="font-body text-body-sm text-dark-on-surface-variant"></p>
-        <div id="pmThumbs" class="flex flex-wrap gap-gutter-sm"></div>
+        <p id="pmCaption" data-dyn aria-live="polite" class="font-body text-body-sm text-dark-on-surface-variant"></p>
+        <div id="pmThumbs" data-dyn class="flex flex-wrap gap-gutter-sm"></div>
       </div>
 
       <div class="min-w-0 flex flex-col gap-gutter-lg">
-        <ul id="pmTags" class="flex flex-wrap gap-gutter-sm"></ul>
+        <ul id="pmTags" data-dyn class="flex flex-wrap gap-gutter-sm"></ul>
 
         <section class="flex flex-col gap-gutter-sm">
           <h4 class="font-body text-title-md text-dark-on-surface">What it does</h4>
-          <p id="pmWhat" class="font-body text-body-md text-dark-on-surface-variant text-pretty"></p>
+          <p id="pmWhat" data-dyn class="font-body text-body-md text-dark-on-surface-variant text-pretty"></p>
         </section>
 
         <section id="pmHow" class="flex flex-col gap-gutter-sm">
           <h4 class="font-body text-title-md text-dark-on-surface">How it was built</h4>
-          <div id="pmSteps" class="flex flex-col gap-gutter-lg"></div>
+          <div id="pmSteps" data-dyn class="flex flex-col gap-gutter-lg"></div>
         </section>
       </div>
     </div>
   </dialog>
 
+  <script src="assets/scripts/i18n.js"></script>
   <script src="assets/scripts/script.js"></script>
 </body>
 
